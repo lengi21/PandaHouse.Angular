@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ge.pandahouse.menu'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'ge.pandahouse.menu'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+        buildConfigField 'String', 'MENU_URL', '"https://menu.pandahouse2025.ge/"'
+        buildConfigField 'String', 'ADMIN_URL', '"https://admin.pandahouse2025.ge/admin/sign-in"'
+        buildConfigField 'String', 'UPDATE_URL', '"https://menu.pandahouse2025.ge/android/version.json"'
+    }
+    buildFeatures { buildConfig true }
+}
